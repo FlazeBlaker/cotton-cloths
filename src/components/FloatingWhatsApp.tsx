@@ -8,7 +8,7 @@ export default function FloatingWhatsApp() {
   return (
     <button
       onClick={handleWhatsAppClick}
-      className="fixed bottom-8 right-8 z-50 flex items-center justify-center w-16 h-16 bg-green-500 text-white rounded-full shadow-lg hover:shadow-xl"
+      className="fixed bottom-8 right-8 z-50 flex items-center justify-center w-16 h-16 bg-green-500 text-white rounded-full shadow-lg hover:shadow-xl hover:scale-110 transition-transform duration-300"
       aria-label="Order via WhatsApp"
     >
       {/* WhatsApp SVG Icon */}
